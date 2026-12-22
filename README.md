@@ -20,3 +20,9 @@ StudentStore reads counters/students.next or starts at 1. It checks that the tar
 Save Amina (W), Bilal (X) and Hina (W). Capture the input form and the students collection with Student-01 through Student-03 and their fields. Close and reopen the app, save Omar (W), then tap View Students and capture all four rows. Try saving a blank section and check that the counter stays at 5.
 
 Running screenshots pending Firebase setup. Add the form and list images under screenshots/ and embed them here before submission.
+
+## Live backend verification • 22 December 2026
+
+A separate Firestore REST test client committed Student-01 through Student-03. After that client exited, a new process read next = 4 and saved Student-04. All four fictional records were retrieved. A blank section was rejected (403), leaving next = 5. This is backend evidence only. Android UI tests and screenshots remain pending because the local virtual device exited during boot.
+
+The original demo database permits unauthenticated reads and constrained atomic creates until 24 December 2026, 00:00 UTC. Use fictional data only. After expiry, configure reviewed access rules before demonstrating. Never use these demo permissions with real student data.
