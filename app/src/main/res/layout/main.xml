@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F7FA" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Student Counter" android:textSize="28sp" android:textStyle="bold" android:textColor="#15304A"/>
+    <EditText android:id="@+id/name" android:layout_width="match_parent" android:layout_height="56dp"
+        android:inputType="textPersonName|textCapWords" android:hint="Student Name" android:maxLength="100"/>
+    <EditText android:id="@+id/section" android:layout_width="match_parent" android:layout_height="56dp"
+        android:inputType="textCapCharacters" android:hint="Section" android:maxLength="24"/>
+    <Button android:id="@+id/save" android:layout_width="match_parent" android:layout_height="54dp"
+        android:backgroundTint="#00695C" android:textColor="#FFFFFF" android:text="Save Student"/>
+    <Button android:id="@+id/view" android:layout_width="match_parent" android:layout_height="54dp"
+        android:backgroundTint="#15304A" android:textColor="#FFFFFF" android:text="View Students"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingVertical="8dp" android:textSize="16sp" android:textColor="#154D49" android:accessibilityLiveRegion="polite"/>
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>
