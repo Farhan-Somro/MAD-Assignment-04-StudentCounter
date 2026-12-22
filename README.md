@@ -19,10 +19,19 @@ StudentStore reads counters/students.next or starts at 1. It checks that the tar
 
 Save Amina (W), Bilal (X) and Hina (W). Capture the input form and the students collection with Student-01 through Student-03 and their fields. Close and reopen the app, save Omar (W), then tap View Students and capture all four rows. Try saving a blank section and check that the counter stays at 5.
 
-Running screenshots pending Firebase setup. Add the form and list images under screenshots/ and embed them here before submission.
+## Android run on Pixel 5
+
+Firebase Test Lab passed the app on Android 11 (API 30) in 5 minutes 14 seconds. The automated tester supplied random strings for names and sections. The collection grew from four to eight records and the next counter became 9.
+
+| Input | Required field | Five records | Seven records |
+| --- | --- | --- | --- |
+| ![Input](screenshots/form.png) | ![Validation](screenshots/validation.png) | ![Five](screenshots/records.png) | ![Seven](screenshots/seven.png) |
+
+[Open the Test Lab run with project access](https://console.firebase.google.com/project/student-counter-933cc/testlab/histories/bh.55ee6a1619309b2b/matrices/8121058687623736592)
 
 ## Live backend verification • 22 December 2026
 
-A separate Firestore REST test client committed Student-01 through Student-03. After that client exited, a new process read next = 4 and saved Student-04. All four fictional records were retrieved. A blank section was rejected (403), leaving next = 5. This is backend evidence only. Android UI tests and screenshots remain pending because the local virtual device exited during boot.
+A separate Firestore REST test client committed Student-01 through Student-03. After that client exited, a new process read next = 4 and saved Student-04. All four fictional records were retrieved. A blank section was rejected (403), leaving next = 5. The Android test above used this same database after those checks.
 
 The original demo database permits unauthenticated reads and constrained atomic creates until 24 December 2026, 00:00 UTC. Use fictional data only. After expiry, configure reviewed access rules before demonstrating. Never use these demo permissions with real student data.
+
