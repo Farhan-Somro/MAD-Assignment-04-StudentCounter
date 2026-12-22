@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application' version '9.4.1'
+    id 'com.google.gms.google-services' version '4.4.2' apply false
+}
+if (file('google-services.json').exists()) {
+    apply plugin: 'com.google.gms.google-services'
+}
+android {
+    namespace 'edu.uol.studentcounter'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'edu.uol.studentcounter'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
+dependencies {
+    implementation 'com.google.firebase:firebase-firestore:25.1.2'
+}

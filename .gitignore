@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+build/
+*.iml
+local.properties
+google-services*.json
+*.jks
+*.keystore
+*.pem
+.env*
+secrets.*
+*.properties
+!gradle-wrapper.properties
+!gradle.properties
