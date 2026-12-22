@@ -33,5 +33,5 @@ Firebase Test Lab passed the app on Android 11 (API 30) in 5 minutes 14 seconds.
 
 A separate Firestore REST test client committed Student-01 through Student-03. After that client exited, a new process read next = 4 and saved Student-04. All four fictional records were retrieved. A blank section was rejected (403), leaving next = 5. The Android test above used this same database after those checks.
 
-The original demo database permits unauthenticated reads and constrained atomic creates until 24 December 2026, 00:00 UTC. Use fictional data only. After expiry, configure reviewed access rules before demonstrating. Never use these demo permissions with real student data.
+The original demo database permits unauthenticated reads and constrained atomic creates until 1 April 2027, 00:00 UTC (through 31 March 2027). Use fictional data only. After expiry, configure reviewed access rules before demonstrating. Never use these demo permissions with real student data.
 
